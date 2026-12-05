@@ -1,9 +1,9 @@
-short-term-ml-weekly · session 2026-12-02 · NAV $97,180.57  ·  marked the book; 
+short-term-ml-weekly · session 2026-12-03 · NAV $96,891.79  ·  marked the book; 
 no rebalance due
 {
   "schema_version": 2,
   "fund": "short-term-ml-weekly",
-  "session": "2026-12-02",
+  "session": "2026-12-03",
   "universe": [
     "SPY",
     "QQQ",
@@ -13,7 +13,7 @@ no rebalance due
     "AMZN",
     "TSLA"
   ],
-  "nav": 97180.570332428,
+  "nav": 96891.78932656863,
   "cash": 141777.21999063113,
   "positions": {
     "AAPL": 18,
@@ -25,32 +25,32 @@ no rebalance due
     "TSLA": -45
   },
   "marks": {
-    "AAPL": 350.95001220703125,
-    "AMZN": 262.4700012207031,
-    "MSFT": 476.5400085449219,
-    "NVDA": 151.72000122070312,
-    "QQQ": 666.260009765625,
-    "SPY": 738.8599853515625,
-    "TSLA": 424.5899963378906
+    "AAPL": 346.8500061035156,
+    "AMZN": 258.7799987792969,
+    "MSFT": 467.1099853515625,
+    "NVDA": 150.57000732421875,
+    "QQQ": 672.1599731445312,
+    "SPY": 739.1799926757812,
+    "TSLA": 424.760009765625
   },
   "benchmark": "SPY",
-  "benchmark_close": 738.8599853515625,
+  "benchmark_close": 739.1799926757812,
   "rebalance": false,
   "executed": null,
   "decision": null,
-  "prev_hash": "c64dc829785a288e0ccf052d073271122f65db8dd06124a9cc39378a5ac19af1",
-  "hash": "d9d6be3dfd8904852ee2ce2959bce856f94add16341db2d2d45d8ad6ad60e15d",
+  "prev_hash": "d9d6be3dfd8904852ee2ce2959bce856f94add16341db2d2d45d8ad6ad60e15d",
+  "hash": "bdaf3e911ed95dcaf9b035540b59c897b0c3e57f6b11eaf481269f6a3f4c407b",
   "code_version": "2.6.1+5e9ff1a",
   "mandate_hash": "85a7d4d507efb851e6a7e308836afb03cb7953c33f6dac03e7ce719ead1112bf",
   "llm_model": null,
   "snapshot_times": null
 }
-short-term-ml-weekly short-term-ml-weekly  ·  SPY QQQ AAPL MSFT NVDA AMZN TSLA  ·  weekly  ·  28 sessions  ·  last 2026-12-02  ·  NAV $97,180.57 (-2.82%)
+short-term-ml-weekly short-term-ml-weekly  ·  SPY QQQ AAPL MSFT NVDA AMZN TSLA  ·  weekly  ·  29 sessions  ·  last 2026-12-03  ·  NAV $96,891.79 (-3.11%)
   book:
-    AAPL: +18 @ 350.95
-    AMZN: +36 @ 262.47
-    MSFT: +8 @ 476.54
-    NVDA: -123 @ 151.72
-    QQQ: -23 @ 666.26
-    SPY: -15 @ 738.86
-    TSLA: -45 @ 424.59
+    AAPL: +18 @ 346.85
+    AMZN: +36 @ 258.78
+    MSFT: +8 @ 467.11
+    NVDA: -123 @ 150.57
+    QQQ: -23 @ 672.16
+    SPY: -15 @ 739.18
+    TSLA: -45 @ 424.76
