@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "fund": "short-term-ml-weekly",
+  "session": "2026-12-17",
+  "universe": [
+    "SPY",
+    "QQQ",
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "TSLA"
+  ],
+  "nav": 103530.7954071503,
+  "cash": 25573.773907516515,
+  "positions": {
+    "AAPL": 60,
+    "AMZN": 32,
+    "MSFT": -16,
+    "NVDA": 165,
+    "QQQ": 18,
+    "SPY": 22,
+    "TSLA": 17
+  },
+  "marks": {
+    "AAPL": 328.7300109863281,
+    "AMZN": 259.42999267578125,
+    "MSFT": 439.20001220703125,
+    "NVDA": 137.77000427246094,
+    "QQQ": 667.3900146484375,
+    "SPY": 719.1400146484375,
+    "TSLA": 376.0299987792969
+  },
+  "benchmark": "SPY",
+  "benchmark_close": 719.1400146484375,
+  "rebalance": false,
+  "executed": null,
+  "decision": null,
+  "prev_hash": "edc37b79bf076db192636ca9a6943016ca6cfe190e9c96094aef5343ca8913c7",
+  "hash": "fb0c5bb50eb9e6dfcddfc6a6a8b2ebcbd7dce62c4d04baf0c974bd563a222ce5",
+  "code_version": "2.6.1+5e9ff1a",
+  "mandate_hash": "85a7d4d507efb851e6a7e308836afb03cb7953c33f6dac03e7ce719ead1112bf",
+  "llm_model": null,
+  "snapshot_times": null
+}
