@@ -1,0 +1,274 @@
+{
+  "schema_version": 2,
+  "fund": "short-term-ml-weekly",
+  "session": "2026-12-21",
+  "universe": [
+    "SPY",
+    "QQQ",
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "TSLA"
+  ],
+  "nav": 105672.21412358097,
+  "cash": 25573.773907516515,
+  "positions": {
+    "AAPL": 60,
+    "AMZN": 32,
+    "MSFT": -16,
+    "NVDA": 165,
+    "QQQ": 18,
+    "SPY": 22,
+    "TSLA": 17
+  },
+  "marks": {
+    "AAPL": 342.010009765625,
+    "AMZN": 269.6199951171875,
+    "MSFT": 458.760009765625,
+    "NVDA": 141.44000244140625,
+    "QQQ": 677.989990234375,
+    "SPY": 731.47998046875,
+    "TSLA": 391.5400085449219
+  },
+  "benchmark": "SPY",
+  "benchmark_close": 731.47998046875,
+  "rebalance": true,
+  "executed": null,
+  "decision": {
+    "schema_version": 2,
+    "fund": "short-term-ml-weekly",
+    "as_of": "2026-12-21",
+    "spec": {
+      "schema_version": 2,
+      "name": "short-term-ml-weekly",
+      "strategies": [
+        {
+          "name": "short-term-ml",
+          "display_name": null,
+          "weight": 1.0,
+          "models": [
+            {
+              "name": "rolling_return",
+              "weight": 1.0,
+              "params": {}
+            }
+          ],
+          "blend": {
+            "method": "conviction_weighted",
+            "gross_target": 1.0,
+            "mode": "long_short"
+          }
+        }
+      ],
+      "risk": {
+        "max_position_pct": 0.2,
+        "max_gross_exposure": 1.0
+      },
+      "capital": 100000.0,
+      "rebalance": "weekly",
+      "benchmark": "SPY"
+    },
+    "universe": [
+      "SPY",
+      "QQQ",
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "AMZN",
+      "TSLA"
+    ],
+    "marks": {
+      "SPY": 731.47998046875,
+      "QQQ": 677.989990234375,
+      "AAPL": 342.010009765625,
+      "MSFT": 458.760009765625,
+      "NVDA": 141.44000244140625,
+      "AMZN": 269.6199951171875,
+      "TSLA": 391.5400085449219
+    },
+    "skipped": [],
+    "strategies": [
+      {
+        "name": "short-term-ml",
+        "slice": 1.0,
+        "signals": [
+          {
+            "model_name": "rolling_return",
+            "ticker": "SPY",
+            "date": "2026-12-21",
+            "value": -0.028212338089981418,
+            "reasoning": "forecast -0.06% over 5 bars from a fit on 475 bars",
+            "components": {
+              "forecast_return": -0.0005643965347726827
+            },
+            "metadata": {
+              "train_rows": 475,
+              "horizon": 5
+            }
+          },
+          {
+            "model_name": "rolling_return",
+            "ticker": "QQQ",
+            "date": "2026-12-21",
+            "value": -0.11543831925769121,
+            "reasoning": "forecast -0.23% over 5 bars from a fit on 475 bars",
+            "components": {
+              "forecast_return": -0.002319104717671662
+            },
+            "metadata": {
+              "train_rows": 475,
+              "horizon": 5
+            }
+          },
+          {
+            "model_name": "rolling_return",
+            "ticker": "AAPL",
+            "date": "2026-12-21",
+            "value": -0.05732783545882655,
+            "reasoning": "forecast -0.11% over 5 bars from a fit on 475 bars",
+            "components": {
+              "forecast_return": -0.0011478152372929968
+            },
+            "metadata": {
+              "train_rows": 475,
+              "horizon": 5
+            }
+          },
+          {
+            "model_name": "rolling_return",
+            "ticker": "MSFT",
+            "date": "2026-12-21",
+            "value": -0.14072267567089733,
+            "reasoning": "forecast -0.28% over 5 bars from a fit on 475 bars",
+            "components": {
+              "forecast_return": -0.002833255511366487
+            },
+            "metadata": {
+              "train_rows": 475,
+              "horizon": 5
+            }
+          },
+          {
+            "model_name": "rolling_return",
+            "ticker": "NVDA",
+            "date": "2026-12-21",
+            "value": 0.5386703380081598,
+            "reasoning": "forecast +1.20% over 5 bars from a fit on 475 bars",
+            "components": {
+              "forecast_return": 0.01204561016203143
+            },
+            "metadata": {
+              "train_rows": 475,
+              "horizon": 5
+            }
+          },
+          {
+            "model_name": "rolling_return",
+            "ticker": "AMZN",
+            "date": "2026-12-21",
+            "value": -0.1907282577586014,
+            "reasoning": "forecast -0.39% over 5 bars from a fit on 475 bars",
+            "components": {
+              "forecast_return": -0.003861856206353664
+            },
+            "metadata": {
+              "train_rows": 475,
+              "horizon": 5
+            }
+          },
+          {
+            "model_name": "rolling_return",
+            "ticker": "TSLA",
+            "date": "2026-12-21",
+            "value": -0.7100660261904282,
+            "reasoning": "forecast -1.77% over 5 bars from a fit on 475 bars",
+            "components": {
+              "forecast_return": -0.017746340400189884
+            },
+            "metadata": {
+              "train_rows": 475,
+              "horizon": 5
+            }
+          }
+        ],
+        "convictions": {
+          "AAPL": -0.05732783545882655,
+          "AMZN": -0.1907282577586014,
+          "MSFT": -0.14072267567089733,
+          "NVDA": 0.5386703380081598,
+          "QQQ": -0.11543831925769121,
+          "SPY": -0.028212338089981418,
+          "TSLA": -0.7100660261904282
+        },
+        "weights": {
+          "AAPL": -0.03218556956724346,
+          "AMZN": -0.10708057542025085,
+          "MSFT": -0.07900593893427656,
+          "NVDA": 0.3024257151697989,
+          "QQQ": -0.06481054143170213,
+          "SPY": -0.015839254403767714,
+          "TSLA": -0.3986524050729604
+        },
+        "eligible_scores": {
+          "AAPL": -0.05732783545882655,
+          "AMZN": -0.1907282577586014,
+          "MSFT": -0.14072267567089733,
+          "NVDA": 0.5386703380081598,
+          "QQQ": -0.11543831925769121,
+          "SPY": -0.028212338089981418,
+          "TSLA": -0.7100660261904282
+        },
+        "flat_reason": null,
+        "final_contribution": {
+          "AAPL": -0.03218556956724346,
+          "AMZN": -0.10708057542025085,
+          "MSFT": -0.07900593893427656,
+          "NVDA": 0.2,
+          "QQQ": -0.06481054143170213,
+          "SPY": -0.015839254403767714,
+          "TSLA": -0.2
+        }
+      }
+    ],
+    "target_weights": {
+      "SPY": -0.015839254403767714,
+      "QQQ": -0.06481054143170213,
+      "AAPL": -0.03218556956724346,
+      "MSFT": -0.07900593893427656,
+      "NVDA": 0.3024257151697989,
+      "AMZN": -0.10708057542025085,
+      "TSLA": -0.3986524050729604
+    },
+    "clamps": [
+      {
+        "limit": "max_position_pct",
+        "ticker": "NVDA",
+        "before": 0.3024257151697989,
+        "after": 0.2
+      },
+      {
+        "limit": "max_position_pct",
+        "ticker": "TSLA",
+        "before": -0.3986524050729604,
+        "after": -0.2
+      }
+    ],
+    "final_weights": {
+      "AAPL": -0.03218556956724346,
+      "AMZN": -0.10708057542025085,
+      "MSFT": -0.07900593893427656,
+      "NVDA": 0.2,
+      "QQQ": -0.06481054143170213,
+      "SPY": -0.015839254403767714,
+      "TSLA": -0.2
+    },
+    "risk_scale_factor": null
+  },
+  "prev_hash": "75ed7e944df0920239dfd008449bb628f657dda304e70419cbc0c1805b4ed856",
+  "hash": "8cb0c5e195ccd8f2bbe8bfb8deaa8a1ca73675433a2192f5f207ffc53ce79923",
+  "code_version": "2.6.1+5e9ff1a",
+  "mandate_hash": "85a7d4d507efb851e6a7e308836afb03cb7953c33f6dac03e7ce719ead1112bf",
+  "llm_model": null,
+  "snapshot_times": null
+}
